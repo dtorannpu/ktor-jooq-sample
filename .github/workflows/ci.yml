@@ -15,7 +15,7 @@ jobs:
       DB_PORT: 5432
     services:
       db:
-        image: postgres:18.6
+        image: postgres:19.0
         env:
           POSTGRES_DB: ${{ secrets.DB_NAME }}
           POSTGRES_USER: ${{ secrets.DB_USER }}
